@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Usuario\\Documents\\7mo Semestre\\Programacion III\\PruebaRabbitQM\\RabbitMQconsumer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BC9A5047-F305-40C0-AE9E-DCDB1F9CA010}|RabbitMQconsumer\\RabbitMQconsumer.csproj|c:\\users\\usuario\\documents\\7mo semestre\\programacion iii\\pruebarabbitqm\\rabbitmqconsumer\\rabbitmqconsumer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC9A5047-F305-40C0-AE9E-DCDB1F9CA010}|RabbitMQconsumer\\RabbitMQconsumer.csproj|solutionrelative:rabbitmqconsumer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\7mo Semestre\\Programacion III\\PruebaRabbitQM\\RabbitMQconsumer\\RabbitMQconsumer\\Program.cs",
+              "RelativeDocumentMoniker": "RabbitMQconsumer\\Program.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\7mo Semestre\\Programacion III\\PruebaRabbitQM\\RabbitMQconsumer\\RabbitMQconsumer\\Program.cs",
+              "RelativeToolTip": "RabbitMQconsumer\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T07:39:13.883Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

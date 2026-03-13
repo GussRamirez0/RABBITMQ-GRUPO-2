@@ -1,0 +1,17 @@
+C:\Users\Usuario\Documents\7mo Semestre\Programacion III\PruebaRabbitQM\PruebaConceptoRabbitQM\PruebaConceptoRabbitQM\obj\Debug\net8.0\PruebaConceptoRabbitQM.csproj.AssemblyReference.cache
+C:\Users\Usuario\Documents\7mo Semestre\Programacion III\PruebaRabbitQM\PruebaConceptoRabbitQM\PruebaConceptoRabbitQM\obj\Debug\net8.0\PruebaConceptoRabbitQM.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Documents\7mo Semestre\Programacion III\PruebaRabbitQM\PruebaConceptoRabbitQM\PruebaConceptoRabbitQM\obj\Debug\net8.0\PruebaConceptoRabbitQM.AssemblyInfoInputs.cache
+C:\Users\Usuario\Documents\7mo Semestre\Programacion III\PruebaRabbitQM\PruebaConceptoRabbitQM\PruebaConceptoRabbitQM\obj\Debug\net8.0\PruebaConceptoRabbitQM.AssemblyInfo.cs
+C:\Users\Usuario\Documents\7mo Semestre\Programacion III\PruebaRabbitQM\PruebaConceptoRabbitQM\PruebaConceptoRabbitQM\obj\Debug\net8.0\PruebaConceptoRabbitQM.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Documents\7mo Semestre\Programacion III\PruebaRabbitQM\PruebaConceptoRabbitQM\PruebaConceptoRabbitQM\bin\Debug\net8.0\PruebaConceptoRabbitQM.exe
+C:\Users\Usuario\Documents\7mo Semestre\Programacion III\PruebaRabbitQM\PruebaConceptoRabbitQM\PruebaConceptoRabbitQM\bin\Debug\net8.0\PruebaConceptoRabbitQM.deps.json
+C:\Users\Usuario\Documents\7mo Semestre\Programacion III\PruebaRabbitQM\PruebaConceptoRabbitQM\PruebaConceptoRabbitQM\bin\Debug\net8.0\PruebaConceptoRabbitQM.runtimeconfig.json
+C:\Users\Usuario\Documents\7mo Semestre\Programacion III\PruebaRabbitQM\PruebaConceptoRabbitQM\PruebaConceptoRabbitQM\bin\Debug\net8.0\PruebaConceptoRabbitQM.dll
+C:\Users\Usuario\Documents\7mo Semestre\Programacion III\PruebaRabbitQM\PruebaConceptoRabbitQM\PruebaConceptoRabbitQM\bin\Debug\net8.0\PruebaConceptoRabbitQM.pdb
+C:\Users\Usuario\Documents\7mo Semestre\Programacion III\PruebaRabbitQM\PruebaConceptoRabbitQM\PruebaConceptoRabbitQM\bin\Debug\net8.0\RabbitMQ.Client.dll
+C:\Users\Usuario\Documents\7mo Semestre\Programacion III\PruebaRabbitQM\PruebaConceptoRabbitQM\PruebaConceptoRabbitQM\obj\Debug\net8.0\PruebaCo.B97CC04C.Up2Date
+C:\Users\Usuario\Documents\7mo Semestre\Programacion III\PruebaRabbitQM\PruebaConceptoRabbitQM\PruebaConceptoRabbitQM\obj\Debug\net8.0\PruebaConceptoRabbitQM.dll
+C:\Users\Usuario\Documents\7mo Semestre\Programacion III\PruebaRabbitQM\PruebaConceptoRabbitQM\PruebaConceptoRabbitQM\obj\Debug\net8.0\refint\PruebaConceptoRabbitQM.dll
+C:\Users\Usuario\Documents\7mo Semestre\Programacion III\PruebaRabbitQM\PruebaConceptoRabbitQM\PruebaConceptoRabbitQM\obj\Debug\net8.0\PruebaConceptoRabbitQM.pdb
+C:\Users\Usuario\Documents\7mo Semestre\Programacion III\PruebaRabbitQM\PruebaConceptoRabbitQM\PruebaConceptoRabbitQM\obj\Debug\net8.0\PruebaConceptoRabbitQM.genruntimeconfig.cache
+C:\Users\Usuario\Documents\7mo Semestre\Programacion III\PruebaRabbitQM\PruebaConceptoRabbitQM\PruebaConceptoRabbitQM\obj\Debug\net8.0\ref\PruebaConceptoRabbitQM.dll

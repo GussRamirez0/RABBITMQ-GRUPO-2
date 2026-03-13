@@ -1,0 +1,17 @@
+C:\Users\Usuario\Documents\7mo Semestre\Programacion III\PruebaRabbitQM\RabbitMQconsumer\RabbitMQconsumer\bin\Debug\net8.0\RabbitMQconsumer.exe
+C:\Users\Usuario\Documents\7mo Semestre\Programacion III\PruebaRabbitQM\RabbitMQconsumer\RabbitMQconsumer\bin\Debug\net8.0\RabbitMQconsumer.deps.json
+C:\Users\Usuario\Documents\7mo Semestre\Programacion III\PruebaRabbitQM\RabbitMQconsumer\RabbitMQconsumer\bin\Debug\net8.0\RabbitMQconsumer.runtimeconfig.json
+C:\Users\Usuario\Documents\7mo Semestre\Programacion III\PruebaRabbitQM\RabbitMQconsumer\RabbitMQconsumer\bin\Debug\net8.0\RabbitMQconsumer.dll
+C:\Users\Usuario\Documents\7mo Semestre\Programacion III\PruebaRabbitQM\RabbitMQconsumer\RabbitMQconsumer\bin\Debug\net8.0\RabbitMQconsumer.pdb
+C:\Users\Usuario\Documents\7mo Semestre\Programacion III\PruebaRabbitQM\RabbitMQconsumer\RabbitMQconsumer\bin\Debug\net8.0\RabbitMQ.Client.dll
+C:\Users\Usuario\Documents\7mo Semestre\Programacion III\PruebaRabbitQM\RabbitMQconsumer\RabbitMQconsumer\obj\Debug\net8.0\RabbitMQconsumer.csproj.AssemblyReference.cache
+C:\Users\Usuario\Documents\7mo Semestre\Programacion III\PruebaRabbitQM\RabbitMQconsumer\RabbitMQconsumer\obj\Debug\net8.0\RabbitMQconsumer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Documents\7mo Semestre\Programacion III\PruebaRabbitQM\RabbitMQconsumer\RabbitMQconsumer\obj\Debug\net8.0\RabbitMQconsumer.AssemblyInfoInputs.cache
+C:\Users\Usuario\Documents\7mo Semestre\Programacion III\PruebaRabbitQM\RabbitMQconsumer\RabbitMQconsumer\obj\Debug\net8.0\RabbitMQconsumer.AssemblyInfo.cs
+C:\Users\Usuario\Documents\7mo Semestre\Programacion III\PruebaRabbitQM\RabbitMQconsumer\RabbitMQconsumer\obj\Debug\net8.0\RabbitMQconsumer.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Documents\7mo Semestre\Programacion III\PruebaRabbitQM\RabbitMQconsumer\RabbitMQconsumer\obj\Debug\net8.0\RabbitMQ.B9AD3971.Up2Date
+C:\Users\Usuario\Documents\7mo Semestre\Programacion III\PruebaRabbitQM\RabbitMQconsumer\RabbitMQconsumer\obj\Debug\net8.0\RabbitMQconsumer.dll
+C:\Users\Usuario\Documents\7mo Semestre\Programacion III\PruebaRabbitQM\RabbitMQconsumer\RabbitMQconsumer\obj\Debug\net8.0\refint\RabbitMQconsumer.dll
+C:\Users\Usuario\Documents\7mo Semestre\Programacion III\PruebaRabbitQM\RabbitMQconsumer\RabbitMQconsumer\obj\Debug\net8.0\RabbitMQconsumer.pdb
+C:\Users\Usuario\Documents\7mo Semestre\Programacion III\PruebaRabbitQM\RabbitMQconsumer\RabbitMQconsumer\obj\Debug\net8.0\RabbitMQconsumer.genruntimeconfig.cache
+C:\Users\Usuario\Documents\7mo Semestre\Programacion III\PruebaRabbitQM\RabbitMQconsumer\RabbitMQconsumer\obj\Debug\net8.0\ref\RabbitMQconsumer.dll
